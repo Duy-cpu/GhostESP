@@ -311,6 +311,11 @@ void handle_mesh_cmd(int argc, char **argv);
 
 // Printer command
 void handle_printer_command(int argc, char **argv);
+// BLE Jammer command
+void handle_blejam_cmd(int argc, char **argv);
+
+// PIN Brute-force command
+void handle_pinbrute_cmd(int argc, char **argv);
 
 #ifdef __cplusplus
 }
